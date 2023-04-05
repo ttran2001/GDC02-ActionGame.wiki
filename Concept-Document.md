@@ -40,6 +40,7 @@ Watermelon Farm Defense is a first-person shooter action game that has players p
 ## 2.2 Other Key Features
 * Autonomous farm animals 
 * Cartoony Farm Background
+* Countdown Timer
 ***
 
 
