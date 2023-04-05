@@ -18,7 +18,7 @@
 
 # 1 Game Overview
 ## 1.1 Title, Platform, Genre, Rating, Target Market
-* **Title:** Watermelon Farm Defense
+* **Title:** Watermelon Farm Battle
 * **Platform:** PC Game
 * **Genre:** Strategy/Action
 * **Rating:** E 
