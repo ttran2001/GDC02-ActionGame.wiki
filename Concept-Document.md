@@ -50,7 +50,7 @@ The objective is to have a player defend their watermelons against a number of f
 ***
 # 4 Game Synopsis 
 ## 4.1 Story Setting 
-Farmer Todd, a renowned watermelon farmer that won numerous awards, found out that his farm animals are planning an assault to steal his watermelon for their festival. At first worried about what to do, Farmer Todd realized that there are two good things, that he is an experienced farmer with his farming tools and it is almost harvesting season. With the number of farm tools and the areas where the farm animals can enter, Farmer Todd needs to defend themself for a while just to harvest the watermelon 
+Farmer Todd, a renowned watermelon farmer that won numerous awards, found out that his farm animals are planning an assault to steal his watermelon for their festival. At first worried about what to do, Farmer Todd realized that there are two good things, that he is an experienced farmer with his farming tools and it is almost harvesting season. With the number of farm tools and the areas where the farm animals can enter, Farmer Todd needs to defend themself for a while just to harvest the watermelon.
 
 ## 4.2 Player's Role
 Players take the role of Farmer Todd in a First-Person perspective, where the players use an assortment of farm tools to defend against the number of farm animals. Each animal will have a different speed and health, and their main objective is to steal the watermelon. Players must come up with the best strategy on the best way to fend off the animals until the timer runs out to harvest the watermelon.
