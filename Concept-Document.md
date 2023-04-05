@@ -27,7 +27,7 @@
 * **Game Design Team:** Tyler Tran - Game Designer, Paul Richnow - Game Designer, Shelby Hiens - Game Designer
 
 ## 1.2 High Concept 
-Watermelon Farm Defense is a first-person shooter action game that has players play as a farmer, where they protect many watermelons against numerous farm animals. Players must use several farm tools to defend their watermelons until the timer runs out, indicating that their watermelon is ready to be harvested.
+Watermelon Farm Defense is a first-person shooter action game that have players play as a farmer protecting many watermelons against numerous farm animals. Players must use several farm tools to defend their watermelons until the timer runs out, indicating that the watermelon is ready to be harvested.
 > Experience the vision of a tireless farmer who has to defend his award-winning watermelons against his farm animals. Annoying farm animals trying to eat your crops? Time to use farm tools! 
 
 ***
