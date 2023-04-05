@@ -12,6 +12,7 @@
 [4. Game Synopsis ](https://github.com/ttran2001/GDC02-ActionGame/wiki/Concept-Document#4-game-synopsis)
 * [i. Story Setting](https://github.com/ttran2001/GDC02-ActionGame/wiki/Concept-Document#41-story-setting)
 * [ii. Player's Role ](https://github.com/ttran2001/GDC02-ActionGame/wiki/Concept-Document#42-players-role)
+
 [5. Platform Requirements ](https://github.com/ttran2001/GDC02-ActionGame/wiki/Concept-Document#5-platform-requirements)
 
 ***
