@@ -48,6 +48,9 @@ Watermelon Farm Defense is a first-person shooter action game that have players 
 # 3 Game Objective 
 The objective is to have a player defend their watermelons against a number of farm animals with the use of their farm tools. Players must defend till the timer runs out, indicating to the players that the watermelon is ready to be harvested, ending the game. If farm animals collected all of the watermelons, the game will automatically end, giving a game over screen to the player. The game will also account for star rating for the number of animals that fended off and the amount of watermelon they had left when the timer runs out.
 
+![image](https://user-images.githubusercontent.com/87620828/230801543-3664b371-e384-4dc7-9336-dceb279219c0.png)
+The Watermelon (provided in Unity Asset) that the farm animals are trying to get
+
 ***
 # 4 Game Synopsis 
 ## 4.1 Story Setting 
@@ -55,6 +58,14 @@ Farmer Todd, a renowned watermelon farmer that won numerous awards, found out th
 
 ## 4.2 Player's Role
 Players take the role of Farmer Todd in a First-Person perspective, where the players use an assortment of farm tools to defend against the number of farm animals. Each animal will have a different speed and health, and their main objective is to steal the watermelon. Players must come up with the best strategy on the best way to fend off the animals until the timer runs out to harvest the watermelon.
+
+![image](https://user-images.githubusercontent.com/87620828/230801605-6759c4b6-2f2f-4ed6-b277-a6d1b14cd371.png)
+
+The farm asset provided on Unity Asset store for free
+
+![image](https://user-images.githubusercontent.com/87620828/230801575-8e7e9e4d-454f-4de4-9bad-741b63ce8e3c.png)
+
+The farm animals that the main character are trying to protect their watermelons from
 
 ***
 # 5 Platform Requirements 
