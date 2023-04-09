@@ -28,7 +28,7 @@
 * **Game Design Team:** Tyler Tran - Game Designer, Paul Richnow - Game Designer, Shelby Hiens - Game Designer
 
 ## 1.2 High Concept 
-Watermelon Farm Defense is a first-person shooter action game that have players play as a farmer protecting many watermelons against numerous farm animals. Players must use several farm tools to defend their watermelons until the timer runs out, indicating that the watermelon is ready to be harvested.
+Watermelon Farm Defense is a first-person shooter action game that has players play as a farmer protecting many watermelons against numerous farm animals. Players must use several farm tools to defend their watermelons until the timer runs out, indicating that the watermelon is ready to be harvested.
 > Experience the vision of a tireless farmer who has to defend his award-winning watermelons against his farm animals. Annoying farm animals trying to eat your crops? Time to use farm tools! 
 
 ***
@@ -56,16 +56,16 @@ The Watermelon (provided in Unity Asset) that the farm animals are trying to get
 ## 4.1 Story Setting 
 Farmer Todd, a renowned watermelon farmer that won numerous awards, found out that his farm animals are planning an assault to steal his watermelon for their festival. At first worried about what to do, Farmer Todd realized that there are two good things, that he is an experienced farmer with his farming tools and it is almost harvesting season. With the number of farm tools and the areas where the farm animals can enter, Farmer Todd needs to defend themself for a while just to harvest the watermelon.
 
+![image](https://user-images.githubusercontent.com/87620828/230801605-6759c4b6-2f2f-4ed6-b277-a6d1b14cd371.png)
+
+The farm asset is provided on the Unity Asset store for free
+
 ## 4.2 Player's Role
 Players take the role of Farmer Todd in a First-Person perspective, where the players use an assortment of farm tools to defend against the number of farm animals. Each animal will have a different speed and health, and their main objective is to steal the watermelon. Players must come up with the best strategy on the best way to fend off the animals until the timer runs out to harvest the watermelon.
 
-![image](https://user-images.githubusercontent.com/87620828/230801605-6759c4b6-2f2f-4ed6-b277-a6d1b14cd371.png)
-
-The farm asset provided on Unity Asset store for free
-
 ![image](https://user-images.githubusercontent.com/87620828/230801575-8e7e9e4d-454f-4de4-9bad-741b63ce8e3c.png)
 
-The farm animals that the main character are trying to protect their watermelons from
+The farm animals that the main character is trying to protect their watermelons from
 
 ***
 # 5 Platform Requirements 
