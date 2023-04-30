@@ -1,5 +1,5 @@
 ## Credits
-**Note: ** All prefabs were used from the assets that we downloaded from the Asset store from Unity
+**Note:** All prefabs were used from the assets that we downloaded from the Asset store from Unity
 | Assets | Description | source
 | --- | --- | --- |
 | Sci-Fi Gun Light | Contains a Sci-Fi Gun Asset to represent our water gun | https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-light-87916
