@@ -1,4 +1,4 @@
-# Credits
+## Credits
 | Assets | Description | source
 | --- | --- | --- |
 | Sci-Fi Gun Light | Contains a Sci-Fi Gun Asset to represent our water gun | https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-light-87916
