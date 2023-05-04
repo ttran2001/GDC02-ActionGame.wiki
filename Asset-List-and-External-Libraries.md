@@ -1,10 +1,27 @@
 ## Assets
-| Assets | File Name | Who Designed it?
+| Asset | File Name | Who Designed it?
 | --- | --- | --- |
 | Pellet | Pellets.prefab | Tyler
+| Crosshair | UICrosshair | Tyler
+| Score | UIScore | Tyler
+| Timer | UITimer | Tyler
+| Health | UIHealth | Tyler
+| Level | UILevel | Tyler
+| High Score | UIHighScore | Tyler
+| Title | Title_Text | Shelby
+| Directions | Directions_Text | Shelby
+| Play Button | Play_button | Shelby
+| Credits Button | Credit_button | Tyler
+| Scoring Allocation | UIScore | Tyler
+| Losing Text | Lose_Text | Shelby
+| Play Again Button | PlayAgain_button | Shelby
+| Final Score | UIFinalScore | Tyler
+| Winning Text | Title_Text | Shelby
+| Menu Button | Play_button | Shelby
+
 
 ## Credits
-| Assets | File Name (Directory) | source
+| Assets | File Name (Directory) | Source
 | --- | --- | --- |
 Water Gun | SciFiGunLightBlue_1.prefab | https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-light-87916
 Watermelon | Watermelon_2048.prefab | https://assetstore.unity.com/packages/3d/props/food/watermelon-pbr-free-238319 
