@@ -1,10 +1,8 @@
 ## UI Assets 
-| Assets | Description | Location
+# Assets
+| Assets | File Name | Who Designed it?
 | --- | --- | --- |
-| Sci-Fi Gun Light | Start_Menu| https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-light-87916
-| Watermelon PBR Free | Start_Menu | https://assetstore.unity.com/packages/3d/props/food/watermelon-pbr-free-238319 
-| Low Poly Farm Pack Lite | An assortment of assets of farm stuff | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
-| Farm Animals Set | An asset of farm animals (our enemies) | https://assetstore.unity.com/packages/3d/farm-animals-set-97945
+| Pellet | Pellets.prefab | Tyler
 
 ## Credits
 **Note:** All prefabs were used from the assets that we downloaded from the Asset store from Unity
