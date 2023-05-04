@@ -14,3 +14,4 @@
 | ScoreScript | A script program that overrides the UIScore and displays it on the game. Updates when animals despawns from water gun | Tyler
 | CursorInvisible | A script program that makes the cursor invisible when game switch to fps | Tyler
 | CursorVisible | A script program that makes the cursor visible when the user is in the start and end menu | Shelby
+| BasicRigidBody | A script program that programs the rigidbody for the fps | Provided by Unity
