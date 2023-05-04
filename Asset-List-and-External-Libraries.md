@@ -2,6 +2,10 @@
 | Asset | File Name | Who Designed it?
 | --- | --- | --- |
 | Pellet | Pellets.prefab | Tyler
+
+## UI Assets
+| Asset | File Name | Who Designed it?
+| --- | --- | --- |
 | Crosshair | UICrosshair | Tyler
 | Score | UIScore | Tyler
 | Timer | UITimer | Tyler
