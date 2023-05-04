@@ -12,9 +12,9 @@ Water Gun | SciFiGunLightBlue_1.prefab | https://assetstore.unity.com/packages/3
 Watermelon | Watermelon_2048.prefab | https://assetstore.unity.com/packages/3d/props/food/watermelon-pbr-free-238319 
 Watering Can | WateringCan_01.prefab | LowPolyFarmLite  | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
 Fence | Fence_01.prefab | LowPolyFarmLite  | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
-Mud | Mud.01.prefab | LowPolyFarmLite  | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
-Tree | Tree_04.prefab | LowPolyFarmLite  | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
-Box | Box_01.prefab | LowPolyFarmLite | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
+Mud | Mud.01.prefab | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
+Tree | Tree_04.prefab | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
+Box | Box_01.prefab | https://assetstore.unity.com/packages/3d/environments/industrial/low-poly-farm-pack-lite-188100
 Brown Chicken | ChickenBrown_Variant.prefab | https://assetstore.unity.com/packages/3d/farm-animals-set-97945
 BIW Cow | CowBIW_Variant.prefab | https://assetstore.unity.com/packages/3d/farm-animals-set-97945
 White Duck | DuckWhite_Variant.prefab | https://assetstore.unity.com/packages/3d/farm-animals-set-97945
