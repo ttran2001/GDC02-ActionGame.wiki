@@ -1,4 +1,3 @@
-## UI Assets 
 # Assets
 | Assets | File Name | Who Designed it?
 | --- | --- | --- |
