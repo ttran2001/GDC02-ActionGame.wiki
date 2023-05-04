@@ -1,7 +1,7 @@
 ## Assignments
 | Class | Description | Lead Developer
 | --- | --- | --- |
-| AnimalMovement | A script program that programs the animal's health, movement, and speed | Paul
+| AnimalMovement | A script program that programs the animal's health, movement, and speed | Tyler
 | CountDown| A script program that programs the countdown timer and updates the timer UI | Shelby 
 | EndMenu | A script program that programs the end menu | Shelby
 | EnemySpawner | A script program that programs the spawn rate of farm animals | Tyler
