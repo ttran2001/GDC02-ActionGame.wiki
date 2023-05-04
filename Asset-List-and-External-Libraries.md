@@ -1,5 +1,5 @@
 ## UI Assets 
-| | Description | Location
+| Assets | Description | Location
 | --- | --- | --- |
 | Sci-Fi Gun Light | Start_Menu| https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-light-87916
 | Watermelon PBR Free | Start_Menu | https://assetstore.unity.com/packages/3d/props/food/watermelon-pbr-free-238319 
